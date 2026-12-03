@@ -1,7 +1,7 @@
 # Event budget calculator
 # Practice file: change the numbers, add items, commit, push.
 
-guests = 60
+guests = 80
 price_per_head = 85  # food + drinks, in dollars
 
 extras = {
